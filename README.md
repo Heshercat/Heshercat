@@ -1,3 +1,5 @@
+<!--
+
 **I break Terraform on purpose,
 fix what breaks by accident, and roll it to production myself.** 
 
@@ -7,7 +9,6 @@ each built to fail in exactly one way, so a test somewhere can point at it and s
 `Python` · `Terraform` / `OpenTofu` / `Terragrunt` · `Kubernetes` · `Docker` · `MySQL` · `Grafana` · `GitHub Actions`
 
 
-<!--
 ## Alfiia Barylenko ## Hi there 👋
 
 
